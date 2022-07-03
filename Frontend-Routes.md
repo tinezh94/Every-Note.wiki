@@ -5,10 +5,10 @@
   * /home
 
 ## Login Page
-  * /login or Modal
+  * Modal
 
 ## Signup Page
-  * /signup or Modal
+  * Modal
 
 ## Notebooks Page
   * /notebooks
